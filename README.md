@@ -31,7 +31,7 @@ Whether I am reconciling up to **$65,000 in daily operational settlements**, bui
 
 | Domain | Tools & Methodologies |
 | :--- | :--- |
-| **Programming & Data** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) (`Pandas` `NumPy` `Statsmodels`) · ![Stata](https://img.shields.io/badge/Stata-1A5276?style=flat-square) · ![MATLAB](https://img.shields.io/badge/MATLAB-1A5276?style=flat-square) |
+| **Programming & Data** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) (`Pandas` `NumPy` `Statsmodels`) · ![Stata](https://img.shields.io/badge/Stata-1A5276?style=flat-square) `MATLAB`|
 | **BI & Visualization** | ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) `DAX` `Power Query (M)` · ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white) |
 | **Financial Modeling** | ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white) `VBA / Macros` `Power Query` `DCF` `Variance Analysis` |
 | **Quantitative Methods** | Econometrics, Time-Series Forecasting, Regression Analysis, Risk Modeling, Cash Reconciliation |
