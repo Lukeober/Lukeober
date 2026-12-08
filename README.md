@@ -2,7 +2,7 @@
   <!-- Optional: Add a custom banner image here -->
   <!-- <img src="assets/banner.png" alt="Luke Ober Banner" width="100%"> -->
 
-  # Hi, I'm Luke Ober 👋
+  # Hi, I'm Luke Ober 
   ### Mathematical Economics Graduate | Financial & Quantitative Analyst | Banking Operations
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/LukeOber-)
