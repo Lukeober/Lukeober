@@ -27,29 +27,30 @@
 ---
 
 <h2> Technical & Analytical Toolkit </h2>
-
-<div align="center">
 <h4>
+<div align="center">
+
 | Domain | Tools & Methodologies |
 | :--- | :--- |
 | **Programming & Data** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) (`Pandas` `NumPy` `Statsmodels`) · ![Stata](https://img.shields.io/badge/Stata-1A5276?style=flat-square) `MATLAB`|
 | **BI & Visualization** | ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) `DAX` `Power Query (M)` · ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white) |
 | **Financial Modeling** | ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white) `VBA / Macros` `Power Query` `DCF` `Variance Analysis` |
 | **Quantitative Methods** | Econometrics, Time-Series Forecasting, Regression & Risk Analysis, Cash Reconciliation |
-</h4>
-</div>
 
+</div>
+</h4>
 ---
 
-<h2> Featured & Upcoming Projects
+<h2> Featured & Upcoming Projects </h2>
 
-This repository serves as a central hub for my quantitative finance, econometrics, and business intelligence work. Below is a preview of what I am actively building and publishing:
+<h5>This repository serves as a central hub for my quantitative finance, econometrics, and business intelligence work. Below is a preview of what I am actively building and publishing:</h5>
 
 <h3> 1. Corporate Credit & Debt-Capacity Model (Python & Excel) </h3>
-> **Status:** *In Progress*
-* **Overview:** Evaluates corporate creditworthiness, synthetic credit ratings, and maximum debt capacity across a 15-company single-sector peer group using 5 years of historical financials (FY2021–FY2025).
-* **Key Techniques:** SEC EDGAR XBRL API ingestion (sec-edgar-downloader/edgartools), GAAP line-item standardization (14 core fields), Adjusted EBITDA normalization, Altman Z-Score, Net Leverage, Interest Coverage, and Fixed-Charge Coverage Ratio (FCCR).
-* *📸 [Preview Screenshot Coming Soon]*
+<h5>
+- Status: In Progress
+- Overview: Evaluates corporate creditworthiness, synthetic credit ratings, and maximum debt capacity across a 15-company single-sector peer group using 5 years of historical financials (FY2021–FY2025).
+- Key Techniques:** SEC EDGAR XBRL API ingestion (sec-edgar-downloader/edgartools), GAAP line-item standardization (14 core fields), Adjusted EBITDA normalization, Altman Z-Score, Net Leverage, Interest Coverage, and Fixed-Charge Coverage Ratio (FCCR).
+</h5>
 
 <h3>2. Yield-Curve & Rate-Sensitivity Simulator (Python / pandas & numpy) </h3>
 > **Status:** *Not Started(Planned)*
