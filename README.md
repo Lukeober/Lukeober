@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./Assets/banner.svg" alt="Luke Ober - Financial Analytics & Quantitative Modeling" width="100%" />
+</p>
+
 <div align="center">
   <!-- Optional: Add a custom banner image here -->
   <!-- <img src="assets/banner.png" alt="Luke Ober Banner" width="100%"> -->
