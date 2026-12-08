@@ -9,24 +9,24 @@
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/LukeOber-)
   [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Lukeober11@gmail.com)
 
-  <h3>Bridging the gap between macroeconomic theory, financial operations, and data-driven business intelligence.*
+  <h2>Bridging the gap between macroeconomic theory, financial operations, and data-driven business intelligence.
 </div>
 
 ---
 
-## About Me
+<h3> About Me
 
-<h5> I am a Mathematical Economics graduate from Towson University (Minor in Mathematics, *College of Business & Economics Outstanding Graduate*) with hands-on experience in commercial banking operations, aviation financial reconciliation, and macroeconomic forecasting. 
+<h5> I am a Mathematical Economics graduate from Towson University (Minor in Mathematics, College of Business & Economics Outstanding Graduate) with hands-on experience in commercial banking operations, aviation financial reconciliation, and macroeconomic forecasting. 
 
-<h5> Whether I am reconciling up to **$65,000 in daily operational settlements**, building automated **Power BI & DAX** pipelines, or presenting monetary policy recommendations to **Federal Reserve economists** as a College Fed Challenge National Semi-Finalist, I thrive on turning complex datasets into actionable financial insights.
+<h5> Whether I am reconciling up to $65,000 in daily operational settlements, building automated Power BI & DAX pipelines, or presenting monetary policy recommendations to Federal Reserve economists as a College Fed Challenge National Semi-Finalist, I thrive on turning complex datasets into actionable financial insights.
 
-* **Currently:** Universal Banker II at **Truist**
-* **Focus Areas:** Financial Modeling, Econometrics, Time-Series Forecasting, Risk & Variance Analysis, and Business Intelligence
-* **Outside of Finance:** Long-distance running, cycling, Reading, and exploring quantitative market analytics
+* Currently: Universal Banker II at Truist
+* Focus Areas: Financial Modeling, Econometrics, Time-Series Forecasting, Risk & Variance Analysis, and Business Intelligence
+* Outside of Finance: Long-distance running, cycling, Reading, and exploring quantitative market analytics
 
 ---
 
-## Technical & Analytical Toolkit
+<h2> Technical & Analytical Toolkit
 
 <div align="center">
 
