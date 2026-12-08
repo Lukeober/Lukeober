@@ -44,10 +44,10 @@ Whether I am reconciling up to **$65,000 in daily operational settlements**, bui
 
 This repository serves as a central hub for my quantitative finance, econometrics, and business intelligence work. Below is a preview of what I am actively building and publishing:
 
-### 1. 📊 Automated Aviation Operations & Fuel Variance Dashboard *(Power BI / DAX)*
+### 1. 📊 Corporate Credit & Debt-Capacity Model *(Power BI / DAX)*
 > **Status:** *In Documentation / Sanitizing Data for Public Demo*
-* **Overview:** Designed an automated BI reporting pipeline ingesting raw transactional data from Total FBO.
-* **Key Techniques:** Custom Power Query (M) transformations and DAX measures to isolate fuel quantities, eliminate tax double-counting, and track volumetric variance across storage logs and flight cycles.
+* **Overview:** Evaluates corporate creditworthiness, synthetic credit ratings, and maximum debt capacity across a 15-company single-sector peer group using 5 years of historical financials (FY2021–FY2025).
+* **Key Techniques:** SEC EDGAR XBRL API ingestion (sec-edgar-downloader/edgartools), GAAP line-item standardization (14 core fields), Adjusted EBITDA normalization, Altman Z-Score, Net Leverage, Interest Coverage, and Fixed-Charge Coverage Ratio (FCCR).
 * *📸 [Preview Screenshot Coming Soon]*
 
 ### 2. 🏛️ U.S. Macroeconomic Forecasting & Monetary Policy Model *(Python / Stata)*
