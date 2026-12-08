@@ -47,23 +47,23 @@ Whether I am reconciling up to $65,000 in daily operational settlements, buildin
 
 <h3> 1. Corporate Credit & Debt-Capacity Model (Python & Excel) </h3>
 <ul>
-  <li><strong>Status:</strong> <sub> In Progress </sub></li>
-  <li><strong>Overview:</strong> <sub>Evaluates corporate creditworthiness, synthetic credit ratings, and maximum debt capacity across a 15-company single-sector peer group using 5 years of historical financials (FY2021–FY2025). </sub></li>
-  <li><strong>Key Techniques:</strong> <sub>SEC EDGAR XBRL API ingestion (<code>sec-edgar-downloader</code> / <code>edgartools</code>), GAAP line-item standardization (14 core fields), Adjusted EBITDA normalization, Altman Z-Score, Net Leverage, Interest Coverage, and Fixed-Charge Coverage Ratio (FCCR).</sub></li>
+  <li><sub><strong>Status:</strong> In Progress </sub></li>
+  <li> <sub><strong>Overview:</strong> Evaluates corporate creditworthiness, synthetic credit ratings, and maximum debt capacity across a 15-company single-sector peer group using 5 years of historical financials (FY2021–FY2025). </sub></li>
+  <li> <sub><strong>Key Techniques:</strong> SEC EDGAR XBRL API ingestion (<code>sec-edgar-downloader</code> / <code>edgartools</code>), GAAP line-item standardization (14 core fields), Adjusted EBITDA normalization, Altman Z-Score, Net Leverage, Interest Coverage, and Fixed-Charge Coverage Ratio (FCCR).</sub></li>
 </ul>
 
 <h3>2. Yield-Curve & Rate-Sensitivity Simulator (Python / pandas & numpy) </h3>
 <ul> 
-  <li><strong>Status:</strong> <sub>Not Started(Planned)</sub></li>
-  <li><strong> Overview:</strong> <sub> Models interest rate dynamics, yield-curve shifts, and fixed-income rate sensitivity using stochastic simulation.</sub></li>
-<li><strong> Key Techniques:</strong> <sub>Monte Carlo short-rate simulation, parameter calibration/tuning, term-structure modeling, and sensitivity visualization. </sub></li>
+  <li><sub><strong>Status:</strong> <sub>Not Started(Planned)</li>
+  <li><sub><strong> Overview:</strong> Models interest rate dynamics, yield-curve shifts, and fixed-income rate sensitivity using stochastic simulation.</sub></li>
+<li><sub><strong> Key Techniques:</strong> Monte Carlo short-rate simulation, parameter calibration/tuning, term-structure modeling, and sensitivity visualization. </sub></li>
 </ul>
 
 <h3>3. Rolling 12-Month FP&A Variance & EAC Engine (Excel VBA / Python) </h3>
 <ul>
-  <li><strong>Status:</strong> <sub>Not Started(Planned)</sub></li>
-  <li><strong> Overview:</strong> <sub> Tracks ongoing financial performance against budget with a rolling 12-month forecast, Estimate at Completion (EAC) projections, and executive reporting.</sub></li>
-  <li><strong> Key Techniques:</strong> <sub> Price-Volume-Mix (PVM) variance decomposition, waterfall bridge modeling, rolling forecast mechanics, and Power BI executive scorecard design.</sub></li>
+  <li><sub><strong>Status:</strong> Not Started(Planned)</sub></li>
+  <li><sub><strong> Overview:</strong> Tracks ongoing financial performance against budget with a rolling 12-month forecast, Estimate at Completion (EAC) projections, and executive reporting.</sub></li>
+  <li><sub><strong> Key Techniques:</strong> Price-Volume-Mix (PVM) variance decomposition, waterfall bridge modeling, rolling forecast mechanics, and Power BI executive scorecard design.</sub></li>
 </ul>
 
 ---
