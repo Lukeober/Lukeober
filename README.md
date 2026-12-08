@@ -46,12 +46,9 @@ Whether I am reconciling up to $65,000 in daily operational settlements, buildin
 <h5>This repository serves as a central hub for my quantitative finance, econometrics, and business intelligence work. Below is a preview of what I am actively building and publishing:</h5>
 
 <h3> 1. Corporate Credit & Debt-Capacity Model (Python & Excel) </h3>
-* Status: In Progress
-* Overview: Evaluates corporate creditworthiness, synthetic credit ratings, and maximum debt capacity across a 15-company single-sector peer group using 5 years of historical financials (FY2021–FY2025).
-* Key Techniques:** SEC EDGAR XBRL API ingestion (sec-edgar-downloader/edgartools), GAAP line-item standardization (14 core fields), Adjusted EBITDA normalization, Altman Z-Score, Net Leverage, Interest Coverage, and Fixed-Charge Coverage Ratio (FCCR).
 <ul>
-  <li><sub><strong>Status:</strong> In Progress</sub></li>
-  <li><sub><strong>Overview:</strong> Evaluates corporate creditworthiness, synthetic credit ratings, and maximum debt capacity across a 15-company single-sector peer group using 5 years of historical financials (FY2021–FY2025).</sub></li>
+  <li><strong>Status:</strong> In Progress</li>
+  <li><strong>Overview:</strong> Evaluates corporate creditworthiness, synthetic credit ratings, and maximum debt capacity across a 15-company single-sector peer group using 5 years of historical financials (FY2021–FY2025).</li>
   <li><sub><strong>Key Techniques:</strong> SEC EDGAR XBRL API ingestion (<code>sec-edgar-downloader</code> / <code>edgartools</code>), GAAP line-item standardization (14 core fields), Adjusted EBITDA normalization, Altman Z-Score, Net Leverage, Interest Coverage, and Fixed-Charge Coverage Ratio (FCCR).</sub></li>
 </ul>
 
