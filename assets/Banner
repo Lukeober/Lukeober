@@ -1,0 +1,225 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060A17" />
+      <stop offset="50%" stop-color="#0C152B" />
+      <stop offset="100%" stop-color="#071124" />
+    </linearGradient>
+
+    
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00B4D8" stop-opacity="0.15" />
+      <stop offset="45%" stop-color="#00F5D4" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#9D4EDD" stop-opacity="0.85" />
+    </linearGradient>
+
+    
+    <linearGradient id="meshGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#7B2CBF" stop-opacity="0.08" />
+    </linearGradient>
+
+    
+    <linearGradient id="varFill1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#00B4D8" stop-opacity="0.0" />
+    </linearGradient>
+
+    
+    <linearGradient id="varFill2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9D4EDD" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#3A0CA3" stop-opacity="0.0" />
+    </linearGradient>
+
+    
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    
+    <pattern id="smallGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#1E293B" stroke-width="0.5" stroke-opacity="0.3" />
+    </pattern>
+    <pattern id="majorGrid" width="100" height="100" patternUnits="userSpaceOnUse">
+      <rect width="100" height="100" fill="url(#smallGrid)" />
+      <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#334155" stroke-width="0.9" stroke-opacity="0.45" />
+    </pattern>
+  </defs>
+
+  <style>
+    .title { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 800; font-size: 56px; fill: #FFFFFF; letter-spacing: 3px; }
+    .subtitle { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 700; font-size: 20px; fill: #00E5FF; letter-spacing: 2px; }
+    .tagline { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 400; font-size: 14px; fill: #94A3B8; letter-spacing: 3px; }
+    .pill-text { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 600; font-size: 11.5px; fill: #E2E8F0; letter-spacing: 0.6px; }
+    .var-label { font-family: monospace; font-weight: bold; font-size: 13px; fill: #F59E0B; }
+
+    /* Animations */
+    .flow-line {
+      stroke-dasharray: 1500;
+      stroke-dashoffset: 1500;
+      animation: drawLine 3.5s ease-out forwards, pulseLine 5s ease-in-out infinite 3.5s;
+    }
+    .float-3d {
+      animation: floatMesh 6s ease-in-out infinite;
+    }
+    .candle-pulse {
+      animation: candleBreath 4s ease-in-out infinite;
+    }
+    .pulse-dot {
+      animation: dotPulse 2.2s infinite ease-in-out;
+    }
+
+    @keyframes drawLine { to { stroke-dashoffset: 0; } }
+    @keyframes pulseLine {
+      0%, 100% { opacity: 0.9; }
+      50% { opacity: 0.45; }
+    }
+    @keyframes floatMesh {
+      0%, 100% { transform: translate(42px, 165px); }
+      50% { transform: translate(42px, 158px); }
+    }
+    @keyframes candleBreath {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 0.55; }
+    }
+    @keyframes dotPulse {
+      0%, 100% { r: 4; opacity: 1; }
+      50% { r: 7; opacity: 0.35; }
+    }
+  </style>
+
+  
+  <rect width="1200" height="360" rx="12" fill="url(#bgGrad)" />
+  <rect width="1200" height="360" rx="12" fill="url(#majorGrid)" />
+
+  
+  <g class="candle-pulse" opacity="0.4">
+    
+    <line x1="65" y1="85" x2="65" y2="145" stroke="#00E5FF" stroke-width="1.5" />
+    <rect x="61" y="98" width="8" height="32" fill="#00E5FF" rx="1" />
+    
+    <line x1="85" y1="95" x2="85" y2="155" stroke="#9D4EDD" stroke-width="1.5" />
+    <rect x="81" y="105" width="8" height="28" fill="#9D4EDD" rx="1" />
+    
+    <line x1="105" y1="70" x2="105" y2="135" stroke="#00E5FF" stroke-width="1.5" />
+    <rect x="101" y="82" width="8" height="36" fill="#00E5FF" rx="1" />
+    
+    <line x1="125" y1="55" x2="125" y2="115" stroke="#00F5D4" stroke-width="1.5" />
+    <rect x="121" y="65" width="8" height="34" fill="#00F5D4" rx="1" />
+    
+    <line x1="145" y1="68" x2="145" y2="122" stroke="#9D4EDD" stroke-width="1.5" />
+    <rect x="141" y="78" width="8" height="24" fill="#9D4EDD" rx="1" />
+    
+    <line x1="165" y1="42" x2="165" y2="102" stroke="#00E5FF" stroke-width="1.5" />
+    <rect x="161" y="54" width="8" height="32" fill="#00E5FF" rx="1" />
+  </g>
+
+  
+  <g class="candle-pulse" opacity="0.45">
+    <line x1="960" y1="110" x2="960" y2="165" stroke="#00E5FF" stroke-width="1.5" />
+    <rect x="956" y="122" width="8" height="28" fill="#00E5FF" rx="1" />
+
+    <line x1="980" y1="95" x2="980" y2="150" stroke="#9D4EDD" stroke-width="1.5" />
+    <rect x="976" y="108" width="8" height="25" fill="#9D4EDD" rx="1" />
+
+    <line x1="1000" y1="75" x2="1000" y2="135" stroke="#00E5FF" stroke-width="1.5" />
+    <rect x="996" y="88" width="8" height="34" fill="#00E5FF" rx="1" />
+
+    <line x1="1020" y1="60" x2="1020" y2="120" stroke="#00F5D4" stroke-width="1.5" />
+    <rect x="1016" y="72" width="8" height="35" fill="#00F5D4" rx="1" />
+
+    <line x1="1040" y1="72" x2="1040" y2="125" stroke="#9D4EDD" stroke-width="1.5" />
+    <rect x="1036" y="84" width="8" height="24" fill="#9D4EDD" rx="1" />
+
+    <line x1="1060" y1="45" x2="1060" y2="105" stroke="#00E5FF" stroke-width="1.5" />
+    <rect x="1056" y="56" width="8" height="36" fill="#00E5FF" rx="1" />
+
+    <line x1="1080" y1="30" x2="1080" y2="90" stroke="#00F5D4" stroke-width="1.5" />
+    <rect x="1076" y="40" width="8" height="38" fill="#00F5D4" rx="1" />
+
+    <line x1="1100" y1="38" x2="1100" y2="88" stroke="#9D4EDD" stroke-width="1.5" />
+    <rect x="1096" y="48" width="8" height="22" fill="#9D4EDD" rx="1" />
+
+    <line x1="1120" y1="18" x2="1120" y2="75" stroke="#00E5FF" stroke-width="1.5" />
+    <rect x="1116" y="28" width="8" height="34" fill="#00E5FF" rx="1" />
+  </g>
+
+  
+  <g class="float-3d" transform="translate(42, 165)" opacity="0.85">
+    
+    <path d="M 10 65 Q 55 35, 100 45 T 180 15 L 220 48 Q 175 75, 130 68 T 50 98 Z" fill="url(#meshGrad)" stroke="#00E5FF" stroke-width="1.3" />
+    
+    <path d="M 20 73 Q 65 43, 110 52 T 190 23" fill="none" stroke="#00E5FF" stroke-width="0.9" stroke-opacity="0.75" />
+    <path d="M 30 81 Q 75 51, 120 60 T 200 31" fill="none" stroke="#00F5D4" stroke-width="0.9" stroke-opacity="0.75" />
+    <path d="M 40 89 Q 85 59, 130 68 T 210 39" fill="none" stroke="#9D4EDD" stroke-width="0.9" stroke-opacity="0.75" />
+    
+    <line x1="42" y1="53" x2="82" y2="86" stroke="#00E5FF" stroke-width="0.8" stroke-opacity="0.6" />
+    <line x1="78" y1="44" x2="118" y2="76" stroke="#00E5FF" stroke-width="0.8" stroke-opacity="0.6" />
+    <line x1="114" y1="38" x2="154" y2="70" stroke="#00F5D4" stroke-width="0.8" stroke-opacity="0.6" />
+    <line x1="148" y1="26" x2="188" y2="59" stroke="#9D4EDD" stroke-width="0.8" stroke-opacity="0.6" />
+    
+    <polyline points="8,40 8,102 225,102" fill="none" stroke="#475569" stroke-width="1" stroke-dasharray="2,2" />
+  </g>
+
+  
+  <path class="flow-line" d="M 35 245 L 130 220 L 210 232 L 310 175 L 405 188 L 515 128 L 635 142 L 755 88 L 875 102 L 1005 48 L 1145 30" fill="none" stroke="url(#lineGrad)" stroke-width="2.8" filter="url(#neonGlow)" />
+
+  
+  <circle class="pulse-dot" cx="1005" cy="48" r="4" fill="#00F5D4" filter="url(#neonGlow)" />
+  <circle class="pulse-dot" cx="755" cy="88" r="4" fill="#00E5FF" />
+  <circle class="pulse-dot" cx="310" cy="175" r="3.5" fill="#9D4EDD" />
+
+  
+  <g transform="translate(275, 108)">
+    <path d="M -38 12 A 38 38 0 0 1 38 12" fill="none" stroke="#1E293B" stroke-width="8" stroke-linecap="round" />
+    <path d="M -38 12 A 38 38 0 0 1 20 -26" fill="none" stroke="#00E5FF" stroke-width="8" stroke-linecap="round" filter="url(#neonGlow)" />
+    <line x1="0" y1="12" x2="15" y2="-16" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" />
+    <circle cx="0" cy="12" r="4.5" fill="#00E5FF" />
+  </g>
+
+  
+  <g transform="translate(1035, 240)">
+    
+    <path d="M -135 0 C -85 0, -65 -52, -25 -52 C 15 -52, 45 0, 115 0 Z" fill="url(#varFill2)" stroke="#9D4EDD" stroke-width="1.5" stroke-opacity="0.85" />
+    
+    <path d="M -95 0 C -50 0, -32 -78, 10 -78 C 52 -78, 70 0, 115 0 Z" fill="url(#varFill1)" stroke="#00E5FF" stroke-width="2" />
+    
+    <line x1="10" y1="-78" x2="10" y2="0" stroke="#94A3B8" stroke-width="1" stroke-dasharray="3,3" />
+    
+    <line x1="52" y1="-56" x2="52" y2="0" stroke="#F59E0B" stroke-width="2.2" stroke-dasharray="3,2" />
+    <text x="58" y="-38" class="var-label">VaR</text>
+    
+    <line x1="-140" y1="0" x2="125" y2="0" stroke="#475569" stroke-width="1" />
+  </g>
+
+  
+  <text x="600" y="132" text-anchor="middle" class="title" filter="url(#neonGlow)">LUKE OBER</text>
+  <text x="600" y="172" text-anchor="middle" class="subtitle">FINANCIAL ANALYTICS &amp; QUANTITATIVE MODELING</text>
+  <text x="600" y="202" text-anchor="middle" class="tagline">PORTFOLIO &amp; QUANT PROJECTS</text>
+
+  
+  <g transform="translate(135, 272)">
+    <rect width="215" height="42" rx="8" fill="#0B132B" fill-opacity="0.9" stroke="#00B4D8" stroke-width="1.2" />
+    <text x="107" y="25" text-anchor="middle" class="pill-text">CORPORATE CREDIT MODEL</text>
+  </g>
+  <g transform="translate(368, 272)">
+    <rect width="215" height="42" rx="8" fill="#0B132B" fill-opacity="0.9" stroke="#00B4D8" stroke-width="1.2" />
+    <text x="107" y="25" text-anchor="middle" class="pill-text">YIELD-CURVE SIMULATOR</text>
+  </g>
+  <g transform="translate(601, 272)">
+    <rect width="215" height="42" rx="8" fill="#0B132B" fill-opacity="0.9" stroke="#00B4D8" stroke-width="1.2" />
+    <text x="107" y="25" text-anchor="middle" class="pill-text">FP&amp;A VARIANCE &amp; EAC</text>
+  </g>
+  <g transform="translate(834, 272)">
+    <rect width="230" height="42" rx="8" fill="#0B132B" fill-opacity="0.9" stroke="#00B4D8" stroke-width="1.2" />
+    <text x="115" y="25" text-anchor="middle" class="pill-text">PORTFOLIO VaR &amp; STRESS TEST</text>
+  </g>
+
+  
+  <rect x="1" y="1" width="1198" height="358" rx="12" fill="none" stroke="#1E293B" stroke-width="2" />
+</svg>
