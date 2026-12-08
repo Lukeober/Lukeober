@@ -1,7 +1,10 @@
 <div align="center">
   <!-- Optional: Add a custom banner image here -->
   <!-- <img src="assets/banner.png" alt="Luke Ober Banner" width="100%"> -->
-
+<p align="center">
+  <img src="./assets/banner.svg" alt="Luke Ober - Financial Analytics & Quantitative Modeling" width="100%" />
+</p>
+  
   # Hi, I'm Luke Ober 
   ### Mathematical Economics Graduate | Financial & Quantitative Analyst | Banking Operations
 
