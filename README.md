@@ -71,9 +71,9 @@ Whether I am reconciling up to $65,000 in daily operational settlements, buildin
 <h2> Education & Honors </h3>
 
 <h4>Bachelor of Science in Economics (Mathematical Economics) | Minor in Mathematics </h4>
-  Towson University — College of Business & Economics Outstanding Graduate | Omicron Delta Epsilon
- <h4>Associate of Arts & Science </h4>
-   Carroll Community College — Cum Laude | Phi Theta Kappa
+  <sub>Towson University — College of Business & Economics Outstanding Graduate | Omicron Delta Epsilon </sub>
+<h4>Associate of Arts & Science </h4>
+   <sub>Carroll Community College — Cum Laude | Phi Theta Kappa</sub>
 
 ---
 
