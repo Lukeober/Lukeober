@@ -49,6 +49,11 @@ Whether I am reconciling up to $65,000 in daily operational settlements, buildin
 * Status: In Progress
 * Overview: Evaluates corporate creditworthiness, synthetic credit ratings, and maximum debt capacity across a 15-company single-sector peer group using 5 years of historical financials (FY2021–FY2025).
 * Key Techniques:** SEC EDGAR XBRL API ingestion (sec-edgar-downloader/edgartools), GAAP line-item standardization (14 core fields), Adjusted EBITDA normalization, Altman Z-Score, Net Leverage, Interest Coverage, and Fixed-Charge Coverage Ratio (FCCR).
+<ul>
+  <li><sub><strong>Status:</strong> In Progress</sub></li>
+  <li><sub><strong>Overview:</strong> Evaluates corporate creditworthiness, synthetic credit ratings, and maximum debt capacity across a 15-company single-sector peer group using 5 years of historical financials (FY2021–FY2025).</sub></li>
+  <li><sub><strong>Key Techniques:</strong> SEC EDGAR XBRL API ingestion (<code>sec-edgar-downloader</code> / <code>edgartools</code>), GAAP line-item standardization (14 core fields), Adjusted EBITDA normalization, Altman Z-Score, Net Leverage, Interest Coverage, and Fixed-Charge Coverage Ratio (FCCR).</sub></li>
+</ul>
 
 <h3>2. Yield-Curve & Rate-Sensitivity Simulator (Python / pandas & numpy) </h3>
 > **Status:** *Not Started(Planned)*
