@@ -53,10 +53,10 @@ Whether I am reconciling up to $65,000 in daily operational settlements, buildin
 </ul>
 
 <h3>2. Yield-Curve & Rate-Sensitivity Simulator (Python / pandas & numpy) </h3>
-<ul> 
+<ul>
   <li><sub><strong>Status:</strong> <sub>Not Started(Planned)</li>
   <li><sub><strong> Overview:</strong> Models interest rate dynamics, yield-curve shifts, and fixed-income rate sensitivity using stochastic simulation.</sub> </li>
-    <li><sub><strong> Key Techniques:</strong> Monte Carlo short-rate simulation, parameter calibration/tuning, term-structure modeling, and sensitivity visualization. </sub> </li>
+  <li><sub><strong> Key Techniques:</strong> Monte Carlo short-rate simulation, parameter calibration/tuning, term-structure modeling, and sensitivity visualization. </sub> </li>
 </ul>
 
 <h3>3. Rolling 12-Month FP&A Variance & EAC Engine (Excel VBA / Python) </h3>
