@@ -14,19 +14,19 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 I am a **Mathematical Economics** graduate from Towson University (Minor in Mathematics, *College of Business & Economics Outstanding Graduate*) with hands-on experience in commercial banking operations, aviation financial reconciliation, and macroeconomic forecasting. 
 
 Whether I am reconciling up to **$65,000 in daily operational settlements**, building automated **Power BI & DAX** pipelines, or presenting monetary policy recommendations to **Federal Reserve economists** as a College Fed Challenge National Semi-Finalist, I thrive on turning complex datasets into actionable financial insights.
 
-* 🏦 **Currently:** Universal Banker II at **Truist** & Operations Desk Specialist at **Pilatus USA**
-* 📊 **Focus Areas:** Financial Modeling, Econometrics, Time-Series Forecasting, Risk & Variance Analysis, and Business Intelligence
-* 🏃‍♂️ **Outside of Finance:** Long-distance running, cycling, and exploring quantitative market analytics
+* **Currently:** Universal Banker II at **Truist**
+* **Focus Areas:** Financial Modeling, Econometrics, Time-Series Forecasting, Risk & Variance Analysis, and Business Intelligence
+* **Outside of Finance:** Long-distance running, cycling, Reading, and exploring quantitative market analytics
 
 ---
 
-## 🛠️ Technical & Analytical Toolkit
+## Technical & Analytical Toolkit
 
 <div align="center">
 
@@ -41,7 +41,7 @@ Whether I am reconciling up to **$65,000 in daily operational settlements**, bui
 
 ---
 
-## 📈 Featured & Upcoming Projects
+## Featured & Upcoming Projects
 
 This repository serves as a central hub for my quantitative finance, econometrics, and business intelligence work. Below is a preview of what I am actively building and publishing:
 
