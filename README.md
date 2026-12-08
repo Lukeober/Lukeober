@@ -14,7 +14,7 @@
 
 ---
 
-<h3> About Me
+<h3> About Me </h3>
 
 <h5> I am a Mathematical Economics graduate from Towson University (Minor in Mathematics, College of Business & Economics Outstanding Graduate) with hands-on experience in commercial banking operations, aviation financial reconciliation, and macroeconomic forecasting. 
 
@@ -23,20 +23,20 @@
 * Currently: Universal Banker II at Truist
 * Focus Areas: Financial Modeling, Econometrics, Time-Series Forecasting, Risk & Variance Analysis, and Business Intelligence
 * Outside of Finance: Long-distance running, cycling, Reading, and exploring quantitative market analytics
-
+</h5>
 ---
 
-<h2> Technical & Analytical Toolkit
+<h2> Technical & Analytical Toolkit </h2>
 
 <div align="center">
-
+<h4>
 | Domain | Tools & Methodologies |
 | :--- | :--- |
 | **Programming & Data** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) (`Pandas` `NumPy` `Statsmodels`) · ![Stata](https://img.shields.io/badge/Stata-1A5276?style=flat-square) `MATLAB`|
 | **BI & Visualization** | ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) `DAX` `Power Query (M)` · ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white) |
 | **Financial Modeling** | ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white) `VBA / Macros` `Power Query` `DCF` `Variance Analysis` |
 | **Quantitative Methods** | Econometrics, Time-Series Forecasting, Regression & Risk Analysis, Cash Reconciliation |
-
+</h4>
 </div>
 
 ---
