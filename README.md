@@ -44,20 +44,21 @@ Whether I am reconciling up to **$65,000 in daily operational settlements**, bui
 
 This repository serves as a central hub for my quantitative finance, econometrics, and business intelligence work. Below is a preview of what I am actively building and publishing:
 
-### 1. 📊 Corporate Credit & Debt-Capacity Model *(Power BI / DAX)*
-> **Status:** *In Documentation / Sanitizing Data for Public Demo*
+### 1. Corporate Credit & Debt-Capacity Model *(Python & Excel)*
+> **Status:** *In Progress*
 * **Overview:** Evaluates corporate creditworthiness, synthetic credit ratings, and maximum debt capacity across a 15-company single-sector peer group using 5 years of historical financials (FY2021–FY2025).
 * **Key Techniques:** SEC EDGAR XBRL API ingestion (sec-edgar-downloader/edgartools), GAAP line-item standardization (14 core fields), Adjusted EBITDA normalization, Altman Z-Score, Net Leverage, Interest Coverage, and Fixed-Charge Coverage Ratio (FCCR).
 * *📸 [Preview Screenshot Coming Soon]*
 
-### 2. 🏛️ U.S. Macroeconomic Forecasting & Monetary Policy Model *(Python / Stata)*
-> **Status:** *Upcoming Repository*
-* **Overview:** Quantitative analysis inspired by my research for the **College Fed Challenge (National Semi-Finalist)**.
-* **Key Techniques:** Time-series analysis of U.S. labor market dynamics, CPI/PCE inflation trends, and financial volatility to simulate Federal Funds Rate adjustments on macroeconomic equilibrium.
+### 2. Yield-Curve & Rate-Sensitivity Simulator *(Python / pandas & numpy)*
+> **Status:** *Not Started(Planned)*
+* **Overview:** Models interest rate dynamics, yield-curve shifts, and fixed-income rate sensitivity using stochastic simulation.
+* **Key Techniques:** Monte Carlo short-rate simulation, parameter calibration/tuning, term-structure modeling, and sensitivity visualization.
 
-### 3. 💹 Financial Modeling & Risk Analysis Suite *(Excel VBA / Python)*
-> **Status:** *In Development*
-* **Overview:** A collection of dynamic financial models covering cash-flow reconciliation, sensitivity/scenario analysis, and automated ledger auditing.
+### 3. Rolling 12-Month FP&A Variance & EAC Engine *(Excel VBA / Python)*
+> **Status:** *Not Started(Planned)*
+* **Overview:** Tracks ongoing financial performance against budget with a rolling 12-month forecast, Estimate at Completion (EAC) projections, and executive reporting.
+*  **Key Techniques:** Price-Volume-Mix (PVM) variance decomposition, waterfall bridge modeling, rolling forecast mechanics, and Power BI executive scorecard design.
 
 ---
 
