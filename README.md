@@ -4,12 +4,12 @@
 
 <div align="center">
 
-  <h1> Mathematical Economics Graduate | Financial & Quantitative Analyst | Banking Operations
+  <h1> Mathematical Economics Graduate | Financial & Quantitative Analyst | Banking Operations </h1>
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/LukeOber-)
   [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Lukeober11@gmail.com)
 
-  <h2>Bridging the gap between macroeconomic theory, financial operations, and data-driven business intelligence.
+  <h2>Bridging the gap between macroeconomic theory, financial operations, and data-driven business intelligence.</h2>
 </div>
 
 ---
@@ -41,23 +41,23 @@
 
 ---
 
-## Featured & Upcoming Projects
+<h2> Featured & Upcoming Projects
 
 This repository serves as a central hub for my quantitative finance, econometrics, and business intelligence work. Below is a preview of what I am actively building and publishing:
 
-### 1. Corporate Credit & Debt-Capacity Model *(Python & Excel)*
+<h3> 1. Corporate Credit & Debt-Capacity Model (Python & Excel) </h3>
 > **Status:** *In Progress*
 * **Overview:** Evaluates corporate creditworthiness, synthetic credit ratings, and maximum debt capacity across a 15-company single-sector peer group using 5 years of historical financials (FY2021–FY2025).
 * **Key Techniques:** SEC EDGAR XBRL API ingestion (sec-edgar-downloader/edgartools), GAAP line-item standardization (14 core fields), Adjusted EBITDA normalization, Altman Z-Score, Net Leverage, Interest Coverage, and Fixed-Charge Coverage Ratio (FCCR).
 * *📸 [Preview Screenshot Coming Soon]*
 
-### 2. Yield-Curve & Rate-Sensitivity Simulator *(Python / pandas & numpy)*
+<h3>2. Yield-Curve & Rate-Sensitivity Simulator (Python / pandas & numpy) </h3>
 > **Status:** *Not Started(Planned)*
 * **Overview:** Models interest rate dynamics, yield-curve shifts, and fixed-income rate sensitivity using stochastic simulation.
 * **Key Techniques:** Monte Carlo short-rate simulation, parameter calibration/tuning, term-structure modeling, and sensitivity visualization.
 
-### 3. Rolling 12-Month FP&A Variance & EAC Engine *(Excel VBA / Python)*
-> **Status:** *Not Started(Planned)*
+<h3>3. Rolling 12-Month FP&A Variance & EAC Engine (Excel VBA / Python) </h3>
+> **Status:** Not Started(Planned)
 * **Overview:** Tracks ongoing financial performance against budget with a rolling 12-month forecast, Estimate at Completion (EAC) projections, and executive reporting.
 *  **Key Techniques:** Price-Volume-Mix (PVM) variance decomposition, waterfall bridge modeling, rolling forecast mechanics, and Power BI executive scorecard design.
 
