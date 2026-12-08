@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./Assets/banner.svg" alt="Luke Ober - Financial Analytics & Quantitative Modeling" width="100%" />
+  <img src="./assets/banner.svg" alt="Luke Ober - Financial Analytics & Quantitative Modeling" width="100%" />
 </p>
 
 <div align="center">
