@@ -5,7 +5,7 @@
   <img src="./assets/banner.svg" alt="Luke Ober - Financial Analytics & Quantitative Modeling" width="100%" />
 </p>
   
-  # Hi, I'm Luke Ober 
+  
   ### Mathematical Economics Graduate | Financial & Quantitative Analyst | Banking Operations
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/LukeOber-)
